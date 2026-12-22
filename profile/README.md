@@ -1,46 +1,30 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nexarion-Technologies/.github/main/profile/assets/hero-nexarion-org.svg" alt="Nexarion Technologies: Practical IT Operations, Automation and Systems Engineering" width="100%">
+</p>
+
 # Nexarion Technologies
 
 **Technology operations that behave like a system, not a pile of emergencies.**
 
-[Nexarion Technologies, LLC](https://www.nexariontechnologies.com/) is a Texas-based technology operations and engineering company focused on practical IT execution, integration, automation, security, observability, and controlled AI augmentation.
+![Synthetic Data Only](https://img.shields.io/badge/-Synthetic%20Data%20Only-009B00?style=flat-square) ![Public-Safe](https://img.shields.io/badge/-Public--Safe%20Engineering-009B00?style=flat-square) ![Four public demos](https://img.shields.io/badge/-4%20Public%20Demos-202B64?style=flat-square)
 
-We help organizations move from reactive support and scattered tooling toward documented, measurable, and supportable operations.
+[Nexarion Technologies, LLC](https://www.nexariontechnologies.com/) is a Texas-based technology operations and engineering company serving Midland, Odessa, and the Permian Basin. We do practical IT execution, integration, automation, security, observability, and controlled AI augmentation, built for operators.
+
+*Stabilize. Secure. Automate.*
 
 ## What we work on
 
-### Core technology operations
+| Area | Scope |
+|---|---|
+| **Core technology operations** | Endpoint and server operations, network and site infrastructure, identity, Microsoft 365 and Azure, support processes, monitoring, patch cadence, and living documentation. |
+| **Security and continuity** | Access control, MFA, endpoint protection coordination, credential practices, vulnerability follow-up, backup monitoring, restoration planning, and incident-ready procedures. |
+| **Integration and automation** | REST/JSON APIs, service bridges, n8n orchestration, onboarding and offboarding flows, ticket routing, reporting, approval gates, and repeatable runbooks. |
+| **Data, observability, and evidence** | PostgreSQL and object-storage patterns, logs, metrics, dashboards, health and readiness checks, trace identifiers, and evidence records. |
+| **Practical AI systems** | Bounded retrieval, MCP and context services, source provenance, deterministic validation, human-in-the-loop controls, and separation between analysis and consequential execution. |
 
-Endpoint and server operations, network and site infrastructure, identity administration, Microsoft 365 and Azure, support processes, monitoring, patch cadence, and living technical documentation.
+## Keystone: the operating model
 
-### Security and continuity
-
-Access control, MFA, endpoint protection coordination, credential and secrets practices, vulnerability follow-up, backup monitoring, restoration planning, and incident-ready operating procedures.
-
-### Integration and automation
-
-REST/JSON APIs, service bridges, n8n orchestration, onboarding and offboarding flows, ticket routing, reporting, reconciliation, alerts, approval gates, and repeatable runbooks.
-
-### Data, observability, and evidence
-
-PostgreSQL and object-storage patterns, logs, metrics, dashboards, health and readiness checks, trace identifiers, evidence records, and operational review loops.
-
-### Practical AI systems
-
-Local-first and provider-abstracted AI patterns, bounded retrieval, MCP/context services, source provenance, deterministic validation, human-in-the-loop controls, and explicit separation between analysis and consequential execution.
-
-## Keystone: the organizational operating model
-
-**Keystone** is Nexarion's operating-model framework for connecting business intent to controlled technical execution.
-
-It is based on a few public principles:
-
-- **Visibility:** know what exists, who owns it, and whether it is healthy.
-- **Policy:** turn expectations into documented, reviewable controls and runbooks.
-- **Enforcement:** apply identity, access, security, and approval boundaries consistently.
-- **Automation:** automate repeatable work without hiding failure or bypassing authority.
-- **Audit:** preserve source, trace, decision, and outcome evidence.
-- **Resilience:** design for recovery, restoration, and degraded operation.
-- **Improvement:** use telemetry and review to improve the system over time.
+**Keystone** is Nexarion's operating-model framework for connecting business intent to controlled technical execution: **visibility, policy, enforcement, automation, audit, resilience, and improvement.**
 
 ```mermaid
 flowchart LR
@@ -52,40 +36,37 @@ flowchart LR
     R --> I
 ```
 
-The practical maturity path is:
+The maturity path is **Stabilize → Standardize → Automate → Optimize**. Keystone is an operating theory and delivery framework, not a claim that every internal component is publicly available. Internal specifications, project taxonomy, client adaptations, and private implementation details remain proprietary.
 
-```text
-Stabilize -> Standardize -> Automate -> Optimize
-```
+## Public engineering demos
 
-Keystone is an operating theory and delivery framework, not a claim that every internal component is publicly available. Internal specifications, project taxonomy, client adaptations, and private implementation details remain proprietary.
+Four sanitized demonstrations of selected engineering patterns. Every repository uses synthetic data.
 
-## Public engineering portfolio
+| Demo | What it shows | Stack | Status |
+|---|---|---|---|
+| [**mcp-operations-context-demo**](https://github.com/Nexarion-Technologies/mcp-operations-context-demo) | Read-only MCP retrieval with bounded context, source provenance, and conservative publication controls. | Python 3.11+ · MCP | [![CI](https://img.shields.io/github/actions/workflow/status/Nexarion-Technologies/mcp-operations-context-demo/ci.yml?branch=main&style=flat-square&label=CI&labelColor=02041B)](https://github.com/Nexarion-Technologies/mcp-operations-context-demo/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/Nexarion-Technologies/mcp-operations-context-demo?style=flat-square&labelColor=02041B&color=009B00)](https://github.com/Nexarion-Technologies/mcp-operations-context-demo/blob/main/LICENSE) |
+| [**n8n-ai-workflow-demo**](https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo) | Validation-first n8n orchestration with a synthetic service, fail-closed branches, and evidence output. | Python 3.11+ · n8n · Docker Compose | [![CI](https://img.shields.io/github/actions/workflow/status/Nexarion-Technologies/n8n-ai-workflow-demo/ci.yml?branch=main&style=flat-square&label=CI&labelColor=02041B)](https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/Nexarion-Technologies/n8n-ai-workflow-demo?style=flat-square&labelColor=02041B&color=009B00)](https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo/blob/main/LICENSE) |
+| [**api-bridge-health-demo**](https://github.com/Nexarion-Technologies/api-bridge-health-demo) | Production-shaped FastAPI bridge with health, readiness, schema, metrics, bounded upstream reads, and tests. | Python 3.11+ · FastAPI | [![CI](https://img.shields.io/github/actions/workflow/status/Nexarion-Technologies/api-bridge-health-demo/ci.yml?branch=main&style=flat-square&label=CI&labelColor=02041B)](https://github.com/Nexarion-Technologies/api-bridge-health-demo/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/Nexarion-Technologies/api-bridge-health-demo?style=flat-square&labelColor=02041B&color=009B00)](https://github.com/Nexarion-Technologies/api-bridge-health-demo/blob/main/LICENSE) |
+| [**ai-prompt-eval-harness**](https://github.com/Nexarion-Technologies/ai-prompt-eval-harness) | Deterministic evaluation of grounding, abstention, safety boundaries, structured contracts, and regressions. | Python 3.11+ | [![CI](https://img.shields.io/github/actions/workflow/status/Nexarion-Technologies/ai-prompt-eval-harness/ci.yml?branch=main&style=flat-square&label=CI&labelColor=02041B)](https://github.com/Nexarion-Technologies/ai-prompt-eval-harness/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/Nexarion-Technologies/ai-prompt-eval-harness?style=flat-square&labelColor=02041B&color=009B00)](https://github.com/Nexarion-Technologies/ai-prompt-eval-harness/blob/main/LICENSE) |
 
-These repositories are sanitized demonstrations of selected engineering patterns:
-
-- **[mcp-operations-context-demo](https://github.com/Nexarion-Technologies/mcp-operations-context-demo):** bounded, read-only MCP retrieval with source provenance and conservative publication controls.
-- **[n8n-ai-workflow-demo](https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo):** validation-first orchestration with synthetic services, fail-closed branches, and evidence output.
-- **[api-bridge-health-demo](https://github.com/Nexarion-Technologies/api-bridge-health-demo):** a production-shaped API bridge with health, readiness, metrics, bounded reads, and automated tests.
-- **[ai-prompt-eval-harness](https://github.com/Nexarion-Technologies/ai-prompt-eval-harness):** deterministic evaluation of grounding, abstention, safety boundaries, structured contracts, and regressions.
-
-## Publication boundary
+## Synthetic Data & Public-Safe Engineering
 
 Public repositories use synthetic data and sanitized architecture. They do not contain:
 
 - client data, identities, contracts, or confidential correspondence;
 - live credentials, tokens, tenant identifiers, or private endpoints;
 - internal network topology, host inventories, or production exports;
-- private GitLab history or proprietary implementation details;
+- private repository history or proprietary implementation details;
 - unrestricted execution authority or live consequential actions.
 
 Repository licenses apply only to the contents explicitly published in each repository. They do not grant rights to private systems, client materials, unpublished Keystone specifications, Nexarion branding, or non-public implementation work.
 
-## Collaboration
+## Work with us
 
-Nexarion remains owner-led and open to partnerships, project collaborations, contributors, and employment arrangements involving its principal when roles, ownership, and intellectual-property boundaries are explicit.
+Nexarion is owner-led. Public work is maintained by [Rien Regalado](https://github.com/rienregalado), Founder & Principal Builder. We are open to partnerships, project collaboration, and contributors when roles, ownership, and intellectual-property boundaries are explicit.
 
-Public work is maintained by [Rien Regalado](https://github.com/rienregalado), Owner / Principal.
-
-**Website:** [nexariontechnologies.com](https://www.nexariontechnologies.com/)  
-**Contact:** [info@nexarion.tech](mailto:info@nexarion.tech)
+- **Website:** [nexariontechnologies.com](https://www.nexariontechnologies.com/)
+- **Email:** [info@nexarion.tech](mailto:info@nexarion.tech)
+- **Phone:** 432-216-7900
+- **LinkedIn:** [Nexarion Technologies](https://www.linkedin.com/company/nexariontechnologies/)
+- **Service area:** Midland, Odessa, and the Permian Basin, Texas
